@@ -1,0 +1,228 @@
+:root {
+  color: #0f172a;
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.22), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(245, 158, 11, 0.18), transparent 28%),
+    linear-gradient(135deg, #f5f7fb 0%, #eef7f4 46%, #fffdf7 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: transparent;
+  color: #0f172a;
+}
+
+.frame-root {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.nav-sider {
+  background: rgba(15, 23, 42, 0.92) !important;
+  backdrop-filter: blur(18px);
+}
+
+.brand-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 26px 20px 18px;
+}
+
+.brand-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2dd4bf, #f59e0b);
+  box-shadow: 0 0 20px rgba(45, 212, 191, 0.55);
+}
+
+.brand-name {
+  margin: 0 !important;
+  color: #f8fafc !important;
+  font-size: 18px !important;
+}
+
+.side-menu {
+  background: transparent !important;
+  color: #cbd5e1;
+  border-inline-end: none !important;
+  padding: 6px 12px;
+}
+
+.side-menu .ant-menu-item {
+  margin-block: 10px !important;
+  border-radius: 16px !important;
+  height: 50px !important;
+  line-height: 50px !important;
+}
+
+.side-menu .ant-menu-item-selected {
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.24), rgba(245, 158, 11, 0.18)) !important;
+  color: #f8fafc !important;
+}
+
+.top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 28px !important;
+  height: auto !important;
+  background: transparent !important;
+}
+
+.page-shell {
+  padding: 0 28px 28px;
+}
+
+.page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hero-strip {
+  padding: 24px 28px;
+  border-radius: 28px;
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.93), rgba(8, 47, 73, 0.9)),
+    linear-gradient(120deg, rgba(251, 191, 36, 0.15), transparent);
+  color: #f8fafc;
+  box-shadow: 0 24px 56px rgba(15, 118, 110, 0.22);
+}
+
+.hero-strip h2,
+.hero-strip .ant-typography {
+  color: #f8fafc !important;
+  margin-bottom: 0 !important;
+}
+
+.glass-card {
+  border: 1px solid rgba(148, 163, 184, 0.14) !important;
+  border-radius: 26px !important;
+  background: rgba(255, 255, 255, 0.84) !important;
+  box-shadow: 0 18px 46px rgba(15, 23, 42, 0.08);
+}
+
+.kpi-value {
+  margin: 12px 0 6px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.muted-word {
+  color: #4b5563;
+}
+
+.soft-line {
+  color: #64748b;
+}
+
+.head-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.user-avatar {
+  background: linear-gradient(135deg, #0f766e, #14b8a6) !important;
+}
+
+.data-table {
+  margin-top: 18px;
+}
+
+.panel-skeleton {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 24px;
+  border-radius: 24px;
+}
+
+.login-page {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.login-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(20, 184, 166, 0.24), transparent 24%),
+    radial-gradient(circle at 80% 16%, rgba(245, 158, 11, 0.18), transparent 20%),
+    radial-gradient(circle at 50% 85%, rgba(8, 47, 73, 0.18), transparent 26%);
+}
+
+.login-card {
+  position: relative;
+  width: min(520px, 100%);
+  padding: 18px;
+  border-radius: 30px !important;
+  background: rgba(255, 255, 255, 0.86) !important;
+  box-shadow: 0 28px 66px rgba(15, 23, 42, 0.16);
+}
+
+.login-title {
+  margin-bottom: 28px !important;
+  font-size: 34px !important;
+  line-height: 1.25 !important;
+}
+
+.login-btn {
+  height: 48px;
+  border-radius: 14px;
+  margin-top: 8px;
+}
+
+.upload-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.upload-tip {
+  color: #64748b;
+}
+
+.error-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at top, rgba(20, 184, 166, 0.18), transparent 30%),
+    #f8fafc;
+}
+
+@media (max-width: 992px) {
+  .page-shell {
+    padding: 0 16px 20px;
+  }
+
+  .top-header {
+    padding: 16px !important;
+    flex-wrap: wrap;
+  }
+
+  .hero-strip {
+    padding: 20px;
+  }
+
+  .login-title {
+    font-size: 28px !important;
+  }
+}
